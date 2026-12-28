@@ -52,6 +52,6 @@ jobs:
       run: mvn -V test jacoco:report --file pom.xml --no-transfer-progress
     - name: Upload coverage to Codecov
       # Pin to 6.0.1
-      uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5
+      uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32
       with:
         files: ./target/site/jacoco/jacoco.xml
